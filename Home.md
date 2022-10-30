@@ -4,4 +4,4 @@
 
 ### Para mas información 
 
-[Escribame aqui](Contact) 
+[Escribame aqui](Contacto) 
